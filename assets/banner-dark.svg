@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Luis Manfroni — full-stack and systems-minded engineer</title>
+  <desc id="desc">Dark astral banner with a Grace Gold and Reiatsu Cyan pillar, starlight glints, the name Luis Manfroni, and a short engineering tagline.</desc>
+
+  <defs>
+    <radialGradient id="canvas" cx="50%" cy="44%" r="78%">
+      <stop offset="0%" stop-color="#0D1226" />
+      <stop offset="62%" stop-color="#06070B" />
+      <stop offset="100%" stop-color="#030408" />
+    </radialGradient>
+
+    <radialGradient id="veil-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4CE5FF" stop-opacity="0.20" />
+      <stop offset="55%" stop-color="#4CE5FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#4CE5FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="veil-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#7C5CFF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="veil-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F3C969" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F3C969" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="pillar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4CE5FF" stop-opacity="0" />
+      <stop offset="20%" stop-color="#4CE5FF" />
+      <stop offset="56%" stop-color="#F3C969" />
+      <stop offset="86%" stop-color="#4CE5FF" />
+      <stop offset="100%" stop-color="#4CE5FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="equator" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F3C969" stop-opacity="0.72" />
+      <stop offset="46%" stop-color="#4CE5FF" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#4CE5FF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F6FA" stop-opacity="0.20" />
+      <stop offset="48%" stop-color="#F5F6FA" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#4CE5FF" stop-opacity="0.16" />
+    </linearGradient>
+
+    <linearGradient id="top-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F3C969" stop-opacity="0" />
+      <stop offset="18%" stop-color="#F3C969" stop-opacity="0.85" />
+      <stop offset="58%" stop-color="#4CE5FF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#4CE5FF" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="gold-glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="cyan-glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="pillar-glow" x="-400%" y="-20%" width="900%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <path id="star4" d="M0 -12 L2.7 -2.7 L12 0 L2.7 2.7 L0 12 L-2.7 2.7 L-12 0 L-2.7 -2.7 Z" />
+    <path id="star4-sm" d="M0 -6 L1.4 -1.4 L6 0 L1.4 1.4 L0 6 L-1.4 1.4 L-6 0 L-1.4 -1.4 Z" />
+
+    <clipPath id="frame">
+      <rect width="1120" height="260" rx="14" />
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      }
+      .handle {
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        fill: #4CE5FF;
+      }
+      .handle-slash { fill: #DCE2F2; opacity: 0.85; }
+      .name {
+        font-family: "Outfit", "Inter", "Segoe UI", system-ui, sans-serif;
+        font-size: 62px;
+        font-weight: 800;
+        letter-spacing: -2.6px;
+        fill: #F5F6FA;
+      }
+      .tagline {
+        font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+        font-size: 20.5px;
+        font-weight: 500;
+        letter-spacing: -0.12px;
+        fill: #DCE2F2;
+      }
+      .tagline-hi { fill: #F3C969; font-weight: 600; }
+      .tag {
+        font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+        font-size: 13.5px;
+        font-weight: 500;
+        letter-spacing: 0.11em;
+        fill: #F5F6FA;
+      }
+      .meta {
+        font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.07em;
+        fill: #DCE2F2;
+      }
+      .pill-text {
+        font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 600;
+        letter-spacing: 0.015em;
+        fill: #F5F6FA;
+      }
+      .cursor {
+        fill: #4CE5FF;
+        animation: blink 1.15s steps(1, end) infinite;
+      }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .halo {
+        transform-box: view-box;
+        transform-origin: 20px 17px;
+        animation: halo 2.4s ease-in-out infinite;
+      }
+      .twinkle { animation: twinkle 4.2s ease-in-out infinite; }
+      .twinkle-slow { animation: twinkle 5.8s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 45% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.38; }
+      }
+      @keyframes halo {
+        0%, 100% { opacity: 0.16; transform: scale(1); }
+        50% { opacity: 0.04; transform: scale(1.7); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.5; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor, .pulse, .halo, .twinkle, .twinkle-slow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Sumi Void canvas + BG3 Reiatsu veils -->
+    <rect width="1120" height="260" fill="url(#canvas)" />
+    <ellipse cx="870" cy="40" rx="360" ry="170" fill="url(#veil-violet)" />
+    <ellipse cx="170" cy="250" rx="430" ry="150" fill="url(#veil-cyan)" />
+    <ellipse cx="660" cy="210" rx="360" ry="110" fill="url(#veil-gold)" />
+
+    <!-- Deterministic perimeter starlight -->
+    <g fill="#F5F6FA">
+      <circle cx="482" cy="22" r="1.2" opacity="0.38" />
+      <circle cx="586" cy="42" r="1" opacity="0.28" />
+      <circle cx="732" cy="18" r="1.3" opacity="0.34" />
+      <circle cx="812" cy="68" r="1" opacity="0.26" />
+      <circle cx="1090" cy="92" r="1.2" opacity="0.32" />
+      <circle cx="1072" cy="154" r="1" opacity="0.3" />
+      <circle cx="1028" cy="248" r="1.3" opacity="0.3" />
+      <circle cx="912" cy="241" r="1" opacity="0.26" />
+      <circle cx="748" cy="252" r="1.2" opacity="0.24" />
+      <circle cx="612" cy="236" r="1" opacity="0.28" />
+      <circle cx="52" cy="246" r="1.2" opacity="0.3" />
+      <circle cx="38" cy="170" r="1" opacity="0.24" />
+      <circle cx="60" cy="94" r="1.1" opacity="0.3" />
+    </g>
+
+    <!-- Grace Starburst constellation (FX1) -->
+    <g transform="translate(1038 166)" filter="url(#gold-glow)" class="twinkle">
+      <use href="#star4" fill="#F3C969" opacity="0.94" />
+    </g>
+    <g transform="translate(904 146)" filter="url(#cyan-glow)" class="twinkle-slow">
+      <use href="#star4-sm" fill="#4CE5FF" opacity="0.85" />
+    </g>
+    <g transform="translate(984 102)" class="twinkle-slow">
+      <use href="#star4-sm" fill="#F3C969" opacity="0.68" />
+    </g>
+    <g transform="translate(1094 42)" class="twinkle" style="animation-delay: -1.8s">
+      <use href="#star4-sm" fill="#4CE5FF" opacity="0.62" />
+    </g>
+    <g transform="translate(48 224)" class="twinkle-slow" style="animation-delay: -2.6s">
+      <use href="#star4-sm" fill="#F3C969" opacity="0.58" />
+    </g>
+
+    <!-- UI4(P1) liquid-current pillar -->
+    <rect x="24" y="28" width="4" height="204" rx="2" fill="url(#pillar)" filter="url(#pillar-glow)" />
+
+    <!-- Top energy line -->
+    <rect x="24" y="14" width="1072" height="1.5" fill="url(#top-line)" />
+
+    <!-- Handle + blinking cursor -->
+    <text x="64" y="55" class="mono handle"><tspan class="handle-slash">~/</tspan>luismanfroni</text>
+    <rect class="cursor" x="238" y="40" width="8.5" height="18" rx="1.5" />
+
+    <!-- Status pill -->
+    <g transform="translate(866 30)">
+      <rect width="190" height="34" rx="17" fill="#11141F" stroke="#F5F6FA" stroke-opacity="0.14" />
+      <circle class="halo" cx="20" cy="17" r="8" fill="#3DE6A0" />
+      <circle class="pulse" cx="20" cy="17" r="4" fill="#3DE6A0" />
+      <text x="34" y="21.5" class="pill-text">open to cool roles</text>
+    </g>
+
+    <!-- Name block -->
+    <text x="62" y="128" class="name">Luis Manfroni</text>
+
+    <!-- Tagline (1–2 highlighted words, solid Grace Gold ink) -->
+    <text x="64" y="174" class="tagline">I build <tspan class="tagline-hi">fast tools</tspan>, clean interfaces, and go one layer deeper than necessary.</text>
+
+    <!-- Equator rule -->
+    <rect x="64" y="197" width="992" height="1" fill="url(#equator)" />
+
+    <!-- Stack strip -->
+    <text x="64" y="230" class="tag">typescript  ·  react  ·  node  ·  c#  ·  rust  ·  linux</text>
+    <text x="1056" y="230" class="meta" text-anchor="end">BRAZIL · UTC-3</text>
+  </g>
+
+  <!-- Machined frame -->
+  <rect x="0.75" y="0.75" width="1118.5" height="258.5" rx="13.25" fill="none" stroke="url(#edge)" stroke-width="1.5" />
+</svg>
